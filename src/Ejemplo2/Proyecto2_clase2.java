@@ -12,7 +12,8 @@ public class Proyecto2_clase2 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.print("Hola a todos...!");
+        System.out.println("Hola a todos...!");
+        System.out.println("Mensaje2");
     }
     
 }
